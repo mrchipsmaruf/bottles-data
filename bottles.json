@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "AquaPure Stainless 750",
+    "capacity_ml": 750,
+    "material": "Stainless Steel (double-wall)",
+    "price_usd": 29.99,
+    "color": "Matte Navy",
+    "img": "https://images.unsplash.com/photo-1525253086316-d0c936c814f8?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 2,
+    "name": "HydroMate 1000",
+    "capacity_ml": 1000,
+    "material": "Tritan (BPA-free)",
+    "price_usd": 19.5,
+    "color": "Translucent Teal",
+    "img": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 3,
+    "name": "EcoSip Glass 500",
+    "capacity_ml": 500,
+    "material": "Borosilicate Glass (silicone sleeve)",
+    "price_usd": 24.0,
+    "color": "Clear with Gray Sleeve",
+    "img": "https://images.unsplash.com/photo-1505575972205-8e8b7d8b7b6b?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 4,
+    "name": "TrailBlazer Vacuum 1000",
+    "capacity_ml": 1000,
+    "material": "Stainless Steel (vacuum insulated)",
+    "price_usd": 34.99,
+    "color": "Forest Green",
+    "img": "https://images.unsplash.com/photo-1523986371872-9d3ba2e2f642?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 5,
+    "name": "PocketSip Collapsible 350",
+    "capacity_ml": 350,
+    "material": "Silicone (collapsible)",
+    "price_usd": 12.0,
+    "color": "Coral",
+    "img": "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=80"
+  }
+]
